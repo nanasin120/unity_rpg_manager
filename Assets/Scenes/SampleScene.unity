@@ -674,7 +674,7 @@ GameObject:
   - component: {fileID: 1678186676}
   - component: {fileID: 1678186675}
   - component: {fileID: 1678186674}
-  - component: {fileID: 1678186673}
+  - component: {fileID: 1678186678}
   m_Layer: 6
   m_Name: Chest 2
   m_TagString: Untagged
@@ -682,21 +682,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1678186673
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1678186672}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 779f0b8944dfdc1429a8a9a1a4014f14, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  rules:
-  - {condition: {fileID: 11400000, guid: daf9b9c957524c94e9abaf57d752fee5, type: 2}, action: {fileID: 0}}
-  defaultAction: {fileID: 0}
 --- !u!50 &1678186674
 Rigidbody2D:
   serializedVersion: 4
@@ -836,6 +821,59 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1678186678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1678186672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c398339e9ebcf004996488861586dcaf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rules:
+  - condition:
+      rid: 8555406731925520402
+    action:
+      rid: 8555406731925520399
+  defaultAction:
+    condition:
+      rid: 8555406731925520403
+    action:
+      rid: 8555406731925520404
+  references:
+    version: 2
+    RefIds:
+    - rid: 8555406731925520399
+      type: {class: ShowDialogueAction, ns: , asm: Assembly-CSharp}
+      data:
+        dialogueLines:
+          lines: []
+          sprites: []
+          isPerson: 1
+          typeDelay: 0.1
+          flagRequired: 
+          flagValue: 0
+    - rid: 8555406731925520402
+      type: {class: QuestCondition, ns: , asm: Assembly-CSharp}
+      data:
+        requiredQuest: 
+    - rid: 8555406731925520403
+      type: {class: FlagCondition, ns: , asm: Assembly-CSharp}
+      data:
+        requiredFlag: 
+    - rid: 8555406731925520404
+      type: {class: ShowDialogueAction, ns: , asm: Assembly-CSharp}
+      data:
+        dialogueLines:
+          lines: []
+          sprites: []
+          isPerson: 1
+          typeDelay: 0.1
+          flagRequired: 
+          flagValue: 0
 --- !u!1 &1734666136
 GameObject:
   m_ObjectHideFlags: 0
