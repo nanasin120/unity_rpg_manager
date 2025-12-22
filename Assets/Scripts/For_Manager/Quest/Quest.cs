@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public enum QuestStatus { NotStarted, InProgress, Completed }
+public enum QuestStatus { NotStarted, InProgress, Completed, AfterCompleted }
 
 [System.Serializable]
 public class Quest
@@ -12,4 +12,3 @@ public class Quest
     public QuestStatus status;
     public string flagOnComplete; // 완료 시 켤 플래그
 }
-

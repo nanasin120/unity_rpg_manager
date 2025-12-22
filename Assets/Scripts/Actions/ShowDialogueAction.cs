@@ -2,16 +2,17 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public interface IAction
+public abstract class IAction : ScriptableObject
 {
-    void Execute();
+    public abstract void Execute();
 }
 
 [System.Serializable]
+[CreateAssetMenu(fileName ="ShowDialogueAction", menuName = "Scriptable Object/Action/ShowDialogueAction")]
 public class ShowDialogueAction : IAction
 {
     public Dialogue_Lines dialogueLines;
-    public void Execute()
+    public override void Execute()
     {
         DialogManager.instance.ShowDialog(dialogueLines);
     }

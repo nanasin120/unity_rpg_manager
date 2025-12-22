@@ -27,6 +27,9 @@ public class PlayerMovement : MonoBehaviour
         moveInput.y = Input.GetAxisRaw("Vertical");
 
         moveInput.Normalize();
+
+        if(moveInput != Vector2.zero) PlayerManager.instance.moveDirection = moveInput;
+
         theRB.velocity = moveInput * moveSpeed;
 
         //MoveAnimation();

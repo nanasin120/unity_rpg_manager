@@ -8,6 +8,7 @@ public class PlayerManager : MonoBehaviour
 
     public string playerName = "Hero";
     public Vector2 position = Vector2.zero;
+    public Vector2 moveDirection = Vector2.zero;
     public int level = 1;
     public int exp = 0;
 
